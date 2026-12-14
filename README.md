@@ -1,5 +1,9 @@
 # py-flamegraph
 
+AI-assisted prototype &middot; [Download source](https://github.com/KyleBuildsAI/py-flamegraph-public/archive/refs/heads/main.zip)
+
+Run the setup commands from the extracted project folder in a Python virtual environment.
+
 Profile Python scripts and generate interactive flame graph visualizations in HTML.
 
 ## Features
